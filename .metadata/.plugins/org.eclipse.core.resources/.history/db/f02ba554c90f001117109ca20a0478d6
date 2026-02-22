@@ -1,0 +1,16 @@
+spring.application.name=ERP
+
+
+#to connect Spring Boot application to the MySQL
+spring.datasource.url=jdbc:mysql://localhost:3306/erp
+spring.datasource.username=admin
+spring.datasource.password=Gandhi@123
+
+#JDBC Driver
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+#JPA / Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MyAQL8Dialect
+

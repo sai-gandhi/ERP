@@ -1,0 +1,5 @@
+package com.project.student.model;
+
+public class Attendance {
+
+}
